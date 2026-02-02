@@ -1,0 +1,4 @@
+I picked a schedule that feels realistic to me: waking up, coffee, commute, coding, lunch, getting back to work, working out, and homework. All the setTimeout calls schedule instantly, so if I messed up the timing numbers, events could appear too fast or out of order. 
+It shows that async code runs later, even though the script keeps going. In a normal script, everything runs top to bottom immediately. With setTimeout, you’re basically planning future steps, and the callbacks run when their timers finish.
+I added a random mood at the start and a surprise random delay 
+Real life has overlaps, interruptions, and tasks that take different amounts of time depending on what happens. 
