@@ -10,12 +10,44 @@
   <div id="output" style="margin-top: 40px; font-size: 1.5rem;"></div>
 
   <script>
+    //PRINTS EVENTS
     const output = document.getElementById("output");
-    
-    # ADD CODE HERE
 
+    function addLine(text) {
+      const div = document.createElement("div");
+      div.textContent = text;
+      output.appendChild(div);
+    }
+    //RANDOM MOOD
+    const moods = ["studying 💻", "sleepy 😴", "chaotic 😵‍💫", "chill 😌"];
+    const mood = moods[Math.floor(Math.random() * moods.length)];
+
+    const surpriseDelay = Math.floor(Math.random() * 2000) + 1000; 
+
+    //START
+    output.innerHTML = "";
+    addLine(`6:30 AM — Wake up. Mood: ${mood}`);
+
+    setTimeout(() => addLine("7:00 AM — Coffee ☕"), 1000);
+    setTimeout(() => addLine("8:30 AM — Get to campus 🚗"), 2000);
+    setTimeout(() => addLine("10:00 AM — Coding 👨‍💻"), 3000);
+    setTimeout(() => addLine("12:00 PM — Lunch 🍱"), 4000);
+
+    //SUPRISE
+    setTimeout(() => {
+      addLine("1:30 PM — Surprise: something slows me down 😭");
+      document.body.style.backgroundColor = "#fff3cd";
+    }, 5000 + surpriseDelay);
+
+    setTimeout(() => {
+      addLine("3:00 PM — Back on track 🚀");
+      document.body.style.backgroundColor = "#e9ffe8";
+    }, 6500 + surpriseDelay);
+
+    setTimeout(() => addLine("6:00 PM — Gym 🏃‍♂️"), 8000 + surpriseDelay);
+    setTimeout(() => addLine("9:30 PM — homework 🎧"), 9500 + surpriseDelay);
+    setTimeout(() => addLine("11:00 PM — Sleep 😴"), 11000 + surpriseDelay);
   </script>
 
 </body>
 </html>
-  
